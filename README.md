@@ -11,10 +11,15 @@ No build tools or package installation are required.
 
 ## Publish with GitHub Pages
 
-1. Open the repository's **Settings → Pages**.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select branch **main** and folder **/(root)**, then save.
-4. GitHub Pages will publish the site at the repository's Pages URL.
+One-time repository-owner setup:
+
+1. Open **Settings → Pages** in this repository.
+2. Under **Build and deployment → Source**, select **GitHub Actions**.
+3. Save the setting.
+
+The `.github/workflows/deploy-pages.yml` workflow then publishes the static site whenever `main` is updated. The first deployment will create the `github-pages` environment and publish the site at `https://jugrajsingh08.github.io/Portfolio/`.
+
+If the workflow has already failed before Pages was enabled, push a small README change or rerun the workflow after saving the setting.
 
 ## Featured work
 
