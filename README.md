@@ -1,23 +1,32 @@
-# Portfolio
+# Jugraj Singh — Portfolio
 
-This repository is planned as a personal portfolio website. The site source code has not been added yet.
+A responsive, single-page portfolio highlighting my software projects, technical focus, and engineering contributions.
 
-## About
+## Preview locally
 
-This will eventually hold the source for a portfolio website showcasing projects, skills, and achievements. Currently, no application code is committed here.
+No build tools or package installation are required.
 
-## Active Projects
+1. Clone this repository.
+2. Open `index.html` in a browser.
 
-In the meantime, explore active projects on the GitHub profile:
+## Publish with GitHub Pages
 
-- [**Second Brain**](https://github.com/jugrajsingh08/second-brain) — Full-stack knowledge management app (React + Spring Boot + MySQL)
-- [**Media Metrics**](https://github.com/jugrajsingh08/media-metrics) — Campaign analytics dashboard (React + Node.js + SQLite)
-- [**LeetCode Solutions**](https://github.com/jugrajsingh08/LeetCode) — Java LeetCode solutions organized by topic
+1. Open the repository's **Settings → Pages**.
+2. Under **Build and deployment**, choose **Deploy from a branch**.
+3. Select branch **main** and folder **/(root)**, then save.
+4. GitHub Pages will publish the site at the repository's Pages URL.
 
-## Profile
+## Featured work
 
-[GitHub Profile](https://github.com/jugrajsingh08)
+- [Second Brain](https://github.com/jugrajsingh08/second-brain) — Java, Spring Boot, React, JPA/Hibernate, MySQL-compatible TiDB.
+- [Media Metrics](https://github.com/jugrajsingh08/media-metrics) — React, Node.js, SQLite, CSV validation and analytics.
+- [Job Portal & ATS](https://github.com/AdityaSohal/job-portal-ats) — team project; my merged contributions cover query sanitisation, input handling, CSV safety, regression tests, and CI.
+- [LeetCode solutions](https://github.com/jugrajsingh08/LeetCode) — Java problem-solving practice.
 
-## Author
+## Contact
 
-**Jugraj Singh** — [GitHub](https://github.com/jugrajsingh08)
+- GitHub: https://github.com/jugrajsingh08
+- LinkedIn: https://www.linkedin.com/in/jugrajsingh08/
+- Email: jugraj24by7@gmail.com
+
+The live Second Brain demo is a shared workspace without authentication; the portfolio clearly notes this limitation.
