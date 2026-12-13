@@ -16,6 +16,15 @@
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
   <title>Jugraj Singh | Software Developer Portfolio</title>
+  <script>
+    (() => {
+      const url = new URL(window.location.href);
+      if (url.searchParams.get('utm_source')?.toLowerCase() !== 'chatgpt.com') return;
+      url.searchParams.delete('utm_source');
+      const cleanUrl = url.pathname + url.search + url.hash;
+      window.history.replaceState(window.history.state, '', cleanUrl);
+    })();
+  </script>
 </head>
 <body>
   <div class="portfolio-frame">
