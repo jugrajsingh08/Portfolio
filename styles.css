@@ -167,3 +167,130 @@ h1 { max-width: 710px; margin: 22px 0 24px; font-size: clamp(48px, 6.2vw, 76px);
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
+
+/* Small polish pass: clearer focus states, softer depth, and restrained motion. */
+:root {
+  --accent: #2855dd;
+  --accent-soft: #eaf0ff;
+  --focus-ring: 0 0 0 3px rgba(40, 85, 221, .22);
+}
+body {
+  background:
+    radial-gradient(ellipse at 12% 8%, rgba(49, 93, 230, .055), transparent 30rem),
+    radial-gradient(ellipse at 90% 34%, rgba(72, 168, 137, .045), transparent 28rem),
+    var(--bg);
+}
+::selection { background: #dce6ff; color: #14254f; }
+a:focus-visible, button:focus-visible { outline: none; box-shadow: var(--focus-ring); }
+.scroll-progress {
+  position: fixed;
+  inset: 0 auto auto 0;
+  z-index: 30;
+  width: 100%;
+  height: 3px;
+  pointer-events: none;
+  background: transparent;
+}
+.scroll-progress span {
+  display: block;
+  width: 0;
+  height: 100%;
+  background: linear-gradient(90deg, #2855dd, #4f8bea, #48a889);
+  transform-origin: left;
+}
+.site-header { box-shadow: 0 5px 22px rgba(20, 32, 58, .025); }
+.nav-links a:not(.nav-cta) { position: relative; transition: color .18s ease; }
+.nav-links a:not(.nav-cta)::after {
+  position: absolute;
+  right: 0;
+  bottom: 4px;
+  left: 0;
+  height: 2px;
+  content: "";
+  background: var(--accent);
+  border-radius: 2px;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform .18s ease;
+}
+.nav-links a:not(.nav-cta):hover::after,
+.nav-links a[aria-current="location"]::after { transform: scaleX(1); }
+.nav-links a[aria-current="location"] { color: var(--accent); }
+.button-outline {
+  border: 1px solid rgba(49, 93, 230, .2);
+  background: rgba(255,255,255,.58);
+  color: var(--accent);
+}
+.button-outline:hover { background: white; }
+.hero { position: relative; isolation: isolate; }
+.hero::before {
+  position: absolute;
+  top: 44px;
+  right: -42px;
+  z-index: -1;
+  width: 280px;
+  height: 280px;
+  content: "";
+  border: 1px solid rgba(49, 93, 230, .09);
+  border-radius: 50%;
+  box-shadow: 0 0 0 28px rgba(49, 93, 230, .018), 0 0 0 58px rgba(49, 93, 230, .012);
+  pointer-events: none;
+}
+.hero-card {
+  background:
+    radial-gradient(circle at 100% 0%, rgba(83, 115, 205, .2), transparent 48%),
+    var(--dark);
+  border: 1px solid rgba(255,255,255,.08);
+}
+.project-card {
+  transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+}
+.project-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(49, 93, 230, .22);
+  box-shadow: 0 18px 40px rgba(22,34,57,.09);
+}
+.project-visual::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  background: linear-gradient(135deg, rgba(255,255,255,.2), transparent 48%);
+  pointer-events: none;
+}
+.project-featured .project-visual { min-height: 100%; }
+.project-links a { text-underline-offset: 4px; }
+.project-links a:hover { text-decoration: underline; }
+.tags span, .skill-list span { transition: border-color .18s ease, background .18s ease, color .18s ease; }
+.tags span:hover, .skill-list span:hover {
+  border-color: rgba(49, 93, 230, .28);
+  background: var(--accent-soft);
+  color: #2448ac;
+}
+.achievement-item { transition: padding-left .18s ease; }
+.achievement-item:hover { padding-left: 5px; }
+.contact-section {
+  position: relative;
+  overflow: hidden;
+}
+.contact-section::after {
+  position: absolute;
+  right: 2%;
+  bottom: 8%;
+  width: 190px;
+  height: 190px;
+  content: "";
+  border: 1px solid rgba(49, 93, 230, .1);
+  border-radius: 50%;
+  box-shadow: 0 0 0 22px rgba(49,93,230,.025), 0 0 0 45px rgba(49,93,230,.016);
+  pointer-events: none;
+}
+@media (max-width: 620px) {
+  .hero::before { top: 18px; right: -120px; width: 210px; height: 210px; }
+  .hero-actions .button { flex: 1 1 auto; }
+  .project-card:hover { transform: none; }
+  .contact-section::after { right: -120px; bottom: -65px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .project-card, .achievement-item, .button, .nav-links a::after { transition: none !important; }
+  .project-card:hover, .achievement-item:hover, .button:hover { transform: none; padding-left: initial; }
+}
