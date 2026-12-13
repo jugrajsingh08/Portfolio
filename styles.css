@@ -859,3 +859,47 @@ body {
   }
   .preview-authentic .preview-label { margin-top: 10px; }
 }
+
+
+/* Authentic Job Portal homepage capture */
+.project-preview.preview-authentic-jobportal {
+  display: block;
+  min-height: 0;
+  padding: 14px;
+  background: #0c1014;
+}
+.project-preview.preview-authentic-jobportal::before,
+.project-preview.preview-authentic-jobportal::after { display: none; }
+.preview-authentic-jobportal .screenshot-link {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid #343b47;
+  border-radius: 8px;
+  background: #101116;
+}
+.preview-authentic-jobportal img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 320px;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 8px;
+  background: #101116;
+  transition: transform .2s, border-color .2s;
+}
+.preview-authentic-jobportal .screenshot-link:hover img {
+  border-color: rgba(184,237,155,.5);
+  transform: scale(1.015);
+}
+.preview-authentic-jobportal .preview-label {
+  position: static;
+  display: block;
+  margin-top: 10px;
+  color: #8fa18f;
+  text-align: left;
+}
+@media (max-width: 760px) {
+  .preview-authentic-jobportal img { max-height: 460px; }
+}
