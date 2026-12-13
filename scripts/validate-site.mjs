@@ -40,6 +40,7 @@ assert.ok(html.includes('id="leetcode-grid"'), 'LeetCode history graph must exis
 assert.ok(html.includes('id="leetcode-months"'), 'LeetCode month labels must exist.');
 assert.ok(html.includes('src="assets/hello-world-workspace.svg"'), 'Hello World hero image must be included.');
 assert.ok(js.includes('renderLeetCodeHeatmap'), 'LeetCode heatmap renderer must be present.');
+assert.ok(js.includes('tabindex="0"'), 'LeetCode heatmap days must be keyboard accessible.');
 assert.ok(js.includes("fetch('leetcode-calendar.json'"), 'LeetCode profile snapshot must be loaded.');
 assert.ok(css.includes('.heatmap-day[data-level="4"]'), 'Heatmap intensity styles must exist.');
 assert.ok(history.username === 'jugrajsingh08', 'LeetCode snapshot must belong to the expected public username.');
