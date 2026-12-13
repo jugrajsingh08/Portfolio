@@ -7,7 +7,7 @@ const js = readFileSync('script.js', 'utf8');
 const history = JSON.parse(readFileSync('leetcode-calendar.json', 'utf8'));
 const refreshWorkflow = readFileSync('.github/workflows/refresh-leetcode.yml', 'utf8');
 
-for (const file of ['index.html', 'styles.css', 'script.js', 'favicon.svg', 'assets/hello-world-workspace.svg', 'leetcode-calendar.json', '.github/workflows/refresh-leetcode.yml']) {
+for (const file of ['index.html', 'styles.css', 'script.js', 'favicon.svg', 'assets/hello-world-workspace.svg', 'assets/second-brain-ui.webp', 'assets/media-metrics-ui.webp', 'leetcode-calendar.json', '.github/workflows/refresh-leetcode.yml']) {
   assert.ok(existsSync(file), 'Missing required site asset: ' + file);
 }
 
@@ -39,6 +39,8 @@ assert.deepEqual(actualSkills, expectedSkills, 'Do not add, remove, or rename an
 assert.ok(html.includes('id="leetcode-grid"'), 'LeetCode history graph must exist.');
 assert.ok(html.includes('id="leetcode-months"'), 'LeetCode month labels must exist.');
 assert.ok(html.includes('src="assets/hello-world-workspace.svg"'), 'Hello World hero image must be included.');
+assert.ok(html.includes('src="assets/second-brain-ui.webp"'), 'Second Brain application screenshot must be included.');
+assert.ok(html.includes('src="assets/media-metrics-ui.webp"'), 'Media Metrics application screenshot must be included.');
 assert.ok(js.includes('renderLeetCodeHeatmap'), 'LeetCode heatmap renderer must be present.');
 assert.ok(js.includes('tabindex="0"'), 'LeetCode heatmap days must be keyboard accessible.');
 assert.ok(js.includes("fetch('leetcode-calendar.json'"), 'LeetCode profile snapshot must be loaded.');
