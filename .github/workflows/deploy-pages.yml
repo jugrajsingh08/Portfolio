@@ -27,6 +27,16 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
+      - name: Set up Node.js for static validation
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Validate portfolio assets, links, and Skills section
+        run: |
+          node --check script.js
+          node scripts/validate-site.mjs
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
         with:
