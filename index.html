@@ -3,317 +3,308 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f1e8">
-  <meta name="description" content="Jugraj Singh — Computer Science Engineering student building practical software with Java, backend development, and problem solving.">
-  <meta property="og:title" content="Jugraj Singh — Software Engineer in the Making">
-  <meta property="og:description" content="Selected builds, engineering notes, and milestones by Jugraj Singh.">
+  <meta name="theme-color" content="#f7f8f6">
+  <meta name="description" content="Jugraj Singh — Computer Science Engineering student focused on Java, backend engineering, and building useful software.">
+  <meta property="og:title" content="Jugraj Singh | Software Developer Portfolio">
+  <meta property="og:description" content="Projects, LeetCode activity, technical toolkit, and engineering milestones.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://jugrajsingh08.github.io/Portfolio/">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <title>Jugraj Singh — Software Engineer in the Making</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
+  <title>Jugraj Singh | Software Developer Portfolio</title>
 </head>
 <body>
-  <div class="page-progress" aria-hidden="true"><span></span></div>
+  <div class="reading-progress" aria-hidden="true"><span></span></div>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
     <nav class="nav shell" aria-label="Main navigation">
       <a class="brand" href="#top" aria-label="Jugraj Singh home">
-        <span class="brand-mark">j.</span>
-        <span class="brand-name">jugraj singh<span class="brand-period">.</span></span>
+        <span class="brand-monogram">JS</span>
+        <span class="brand-name">Jugraj Singh<span>.</span></span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation">
         <span></span><span></span>
       </button>
       <div class="nav-links" id="nav-links">
-        <a href="#projects">projects<span>03</span></a>
-        <a href="#about">about</a>
-        <a href="#skills">toolkit</a>
-        <a href="#journey">journey</a>
-        <a href="#notes">notes</a>
-        <a href="#contact">contact</a>
+        <a href="#about">About</a>
+        <a href="#leetcode">LeetCode</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#journey">Journey</a>
       </div>
-      <button class="sketch-toggle" type="button" aria-pressed="false" aria-label="Toggle sketch mode">
-        <span class="sketch-icon" aria-hidden="true">✎</span><span class="sketch-label">sketch</span>
-      </button>
+      <a class="nav-contact" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
 
   <main id="main">
     <section class="hero shell" id="top">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-line"></span> COMPUTER SCIENCE ENGINEERING · 2024—2028</p>
-        <h1>Curious about<br>how things work.<br><em>Driven to build.</em></h1>
-        <p class="hero-intro">Hey, I'm <strong>Jugraj</strong> — a Computer Science Engineering student who likes turning ideas into working software, understanding what happens behind the interface, and learning by building.</p>
+        <p class="eyebrow"><span class="status-dot"></span> CSE UNDERGRADUATE · BACKEND DEVELOPMENT</p>
+        <h1>Hi, I'm<br><span>Jugraj Singh.</span></h1>
+        <p class="hero-lede">I build practical software with <strong>Java and Spring Boot</strong>. I enjoy turning ideas into working products, understanding the systems behind them, and learning through real engineering work.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
-          <a class="button button-text" href="https://github.com/jugrajsingh08" target="_blank" rel="noreferrer">GitHub profile <span aria-hidden="true">↗</span></a>
+          <a class="button button-primary" href="#projects">Explore projects <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="https://github.com/jugrajsingh08" target="_blank" rel="noreferrer">GitHub profile <span aria-hidden="true">↗</span></a>
         </div>
         <div class="hero-socials">
           <a href="https://www.linkedin.com/in/jugrajsingh08/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-          <span>·</span>
           <a href="https://leetcode.com/u/jugrajsingh08/" target="_blank" rel="noreferrer">LeetCode ↗</a>
-          <span>·</span>
           <a href="mailto:jugraj24by7@gmail.com">Email ↗</a>
         </div>
       </div>
-
-      <aside class="hero-aside" aria-label="Current engineering focus">
-        <div class="aside-paper">
-          <div class="paper-topline"><span>FIELD NOTE / 001</span><span>DEC '26</span></div>
-          <p class="aside-kicker">CURRENTLY EXPLORING</p>
-          <h2>From request<br>to <em>reliable</em><br>response.</h2>
-          <div class="stack-flow" aria-label="A simplified backend request flow">
-            <div class="stack-step"><span class="stack-no">01</span><span class="stack-name">HTTP request</span><span class="stack-type">CONTROLLER</span></div>
-            <span class="stack-connector" aria-hidden="true"></span>
-            <div class="stack-step"><span class="stack-no">02</span><span class="stack-name">Business logic</span><span class="stack-type">SERVICE</span></div>
-            <span class="stack-connector" aria-hidden="true"></span>
-            <div class="stack-step"><span class="stack-no">03</span><span class="stack-name">Persistent data</span><span class="stack-type">DATABASE</span></div>
-          </div>
-          <div class="aside-bottom"><span>JAVA / BACKEND</span><span class="aside-stamp">BUILD<br>· TEST ·<br>REPEAT</span></div>
-        </div>
-        <div class="hero-caption"><span class="caption-star">✳</span> Learning in public, one commit at a time.</div>
-      </aside>
-      <div class="hero-index" aria-hidden="true">PORTFOLIO — 2026</div>
-    </section>
-
-    <section class="hero-stats shell" aria-label="Selected highlights">
-      <div class="hero-stat"><strong>8.78</strong><span>CGPA / 10</span></div>
-      <div class="hero-stat"><strong>03</strong><span>FEATURED BUILDS</span></div>
-      <div class="hero-stat"><strong>03</strong><span>MERGED TEAM PRs</span></div>
-      <p>Small proof points.<br><em>Real work behind them.</em></p>
-    </section>
-
-    <section class="ticker-band" aria-label="Portfolio focus">
-      <div class="ticker-track">
-        <span>BUILDING PRACTICAL SOFTWARE</span><i>✳</i><span>JAVA & BACKEND DEVELOPMENT</span><i>✳</i><span>DATA STRUCTURES & ALGORITHMS</span><i>✳</i><span>TEST · LEARN · ITERATE</span><i>✳</i>
-        <span>BUILDING PRACTICAL SOFTWARE</span><i>✳</i><span>JAVA & BACKEND DEVELOPMENT</span><i>✳</i><span>DATA STRUCTURES & ALGORITHMS</span><i>✳</i><span>TEST · LEARN · ITERATE</span><i>✳</i>
+      <div class="hero-visual">
+        <img src="assets/hello-world-workspace.svg" alt="Illustration of a developer workspace with a laptop displaying Hello, World!">
+        <div class="hero-image-caption"><span class="caption-dot"></span> The first program is still the best place to start.</div>
       </div>
+      <div class="hero-bottomline"><span>BASED IN INDIA</span><span>BUILDING · LEARNING · ITERATING</span><span>2024—2028</span></div>
     </section>
 
-    <section class="section shell about-section" id="about">
-      <div class="section-label"><span>01</span><span>THE PERSON BEHIND THE BUILDS</span></div>
-      <div class="about-grid">
-        <div class="section-title-wrap">
-          <p class="eyebrow">A LITTLE ABOUT ME</p>
-          <h2>Not just writing code.<br><em>Understanding it.</em></h2>
-          <span class="hand-note">that's the interesting part ↗</span>
-        </div>
-        <div class="about-copy">
-          <p class="about-lead">I enjoy the space between an idea and a working product — designing an API, modelling data, fixing an edge case, or figuring out why something broke.</p>
-          <p>I'm pursuing a B.E. in Computer Science Engineering at Chitkara Institute of Engineering and Technology. My current focus is strengthening Java and core computer science fundamentals while building applications that solve practical problems.</p>
-          <p>I prefer learning by building, testing, debugging, and documenting software rather than stopping at tutorials.</p>
-          <div class="about-signoff"><span class="signoff-line"></span><span>Currently building. Always learning.</span></div>
-        </div>
-      </div>
+    <section class="quick-facts shell" aria-label="Quick highlights">
+      <div class="quick-fact"><strong>8.78</strong><span>CGPA / 10</span></div>
+      <div class="quick-fact"><strong>03</strong><span>FEATURED PROJECTS</span></div>
+      <div class="quick-fact"><strong>03</strong><span>MERGED TEAM PRs</span></div>
+      <div class="quick-fact quick-fact-note"><span>Focused on building software that is useful, testable, and easy to explain.</span></div>
     </section>
 
-    <section class="section projects-section" id="projects">
-      <div class="shell">
-        <div class="section-label"><span>02</span><span>THINGS I'VE BUILT & CONTRIBUTED TO</span></div>
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">SELECTED WORK / 2026</p>
-            <h2>Built with intent.<br><em>Improved with iteration.</em></h2>
-          </div>
-          <p class="heading-aside">A few projects where I learned by making, testing, breaking, and making things better.</p>
-        </div>
-
-        <div class="project-list">
-          <article class="project-entry project-entry-featured">
-            <div class="project-number"><span>№</span> 001</div>
-            <div class="project-content">
-              <div class="project-meta"><span>FULL-STACK APPLICATION</span><span class="live-mark"><i></i> LIVE DEMO</span></div>
-              <h3>Second Brain<span class="title-period">.</span></h3>
-              <p class="project-subtitle">A personal knowledge workspace</p>
-              <p class="project-description">A note and tag management application built with a React interface and a Java Spring Boot API. It supports creating, organising, searching, and managing notes with relational data persistence.</p>
-              <ul class="project-proof">
-                <li><strong>8 REST endpoints</strong> covering notes, tags, search, and health.</li>
-                <li><strong>14 JUnit tests</strong> covering backend API workflows.</li>
-                <li>Many-to-many note–tag mapping using JPA/Hibernate and MySQL-compatible TiDB.</li>
-              </ul>
-              <div class="project-tags"><span>Java 17</span><span>Spring Boot</span><span>JPA / Hibernate</span><span>React</span><span>MySQL</span></div>
-              <div class="project-actions">
-                <a class="action-primary" href="https://second-brain-uday-e0e2.vercel.app" target="_blank" rel="noreferrer">Open demo <span>↗</span></a>
-                <a href="https://github.com/jugrajsingh08/second-brain" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
-                <a href="https://github.com/jugrajsingh08/second-brain/blob/main/docs/PROJECT_WALKTHROUGH.md" target="_blank" rel="noreferrer">Walkthrough <span>↗</span></a>
-              </div>
-              <p class="project-footnote">The demo is a shared workspace; authentication and per-user data isolation are not implemented.</p>
-            </div>
-            <div class="project-art art-brain" aria-hidden="true">
-              <div class="brain-window">
-                <div class="mock-toolbar"><span></span><span></span><span></span><b>second brain / notes</b></div>
-                <div class="mock-workspace">
-                  <div class="mock-sidebar"><i></i><i></i><i></i><i></i><i></i></div>
-                  <div class="mock-editor"><small>YOUR WORKSPACE / JAVA</small><b>Spring Boot<br>Revision Notes</b><i></i><i></i><i class="short"></i><div class="mock-callout">dependency injection</div></div>
-                </div>
-              </div>
-              <span class="art-caption">CAPTURE · ORGANISE · FIND</span>
-              <span class="art-doodle">✳</span>
-            </div>
-          </article>
-
-          <article class="project-entry">
-            <div class="project-number"><span>№</span> 002</div>
-            <div class="project-content">
-              <div class="project-meta"><span>DATA & ANALYTICS</span><span class="live-mark"><i></i> LIVE DEMO</span></div>
-              <h3>Media Metrics<span class="title-period">.</span></h3>
-              <p class="project-subtitle">Campaign data into useful signals</p>
-              <p class="project-description">A campaign analytics dashboard that imports CSV data, validates records, and calculates performance metrics such as CTR and CPC.</p>
-              <ul class="project-proof">
-                <li>Designed to handle CSV imports up to <strong>10,000 rows</strong>.</li>
-                <li><strong>Atomic SQLite transactions</strong> prevent partial imports.</li>
-                <li>CSV and HTTP API test coverage, campaign filters, and channel summaries.</li>
-              </ul>
-              <div class="project-tags"><span>React</span><span>Node.js</span><span>SQLite</span><span>CSV</span><span>Testing</span></div>
-              <div class="project-actions">
-                <a class="action-primary" href="https://media-metrics.onrender.com/" target="_blank" rel="noreferrer">Open demo <span>↗</span></a>
-                <a href="https://github.com/jugrajsingh08/media-metrics" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
-              </div>
-              <p class="project-footnote">The hosted free-tier database may reset after service restarts; load the demo data to explore the dashboard.</p>
-            </div>
-            <div class="project-art art-metrics" aria-hidden="true">
-              <div class="metrics-window">
-                <div class="metrics-heading"><span>CAMPAIGN OVERVIEW</span><b>LAST 30 DAYS</b></div>
-                <div class="metrics-kpis"><div><small>IMPORT SOURCE</small><b>CSV</b></div><div><small>KEY METRIC</small><b>CTR</b></div></div>
-                <div class="metrics-bars"><i style="height:34%"></i><i style="height:52%"></i><i style="height:43%"></i><i style="height:76%"></i><i style="height:62%"></i><i style="height:91%"></i><i style="height:70%"></i><i style="height:100%"></i></div>
-                <div class="metrics-legend"><span>● impressions</span><span>● clicks</span></div>
-              </div>
-              <span class="art-caption">IMPORT → VALIDATE → ANALYSE</span>
-              <span class="art-doodle">↗</span>
-            </div>
-          </article>
-
-          <article class="project-entry">
-            <div class="project-number"><span>№</span> 003</div>
-            <div class="project-content">
-              <div class="project-meta"><span>TEAM PROJECT / BACKEND CONTRIBUTION</span><span class="live-mark"><i></i> LIVE DEMO</span></div>
-              <h3>Job Portal & ATS<span class="title-period">.</span></h3>
-              <p class="project-subtitle">Contributing to a recruitment workflow platform</p>
-              <p class="project-description">A team-built recruitment platform with candidate, recruiter, and admin workflows. My contributions focused on backend input-hardening and regression coverage.</p>
-              <ul class="project-proof">
-                <li><strong>3 merged pull requests</strong> in the team repository.</li>
-                <li>Query sanitisation, skill input handling, and CSV formula-injection protection.</li>
-                <li>Regression tests and backend CI improvements.</li>
-              </ul>
-              <div class="project-tags"><span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>JWT</span></div>
-              <div class="project-actions">
-                <a class="action-primary" href="https://job-portal-ats-two.vercel.app/" target="_blank" rel="noreferrer">Open demo <span>↗</span></a>
-                <a href="https://github.com/AdityaSohal/job-portal-ats" target="_blank" rel="noreferrer">Team repository <span>↗</span></a>
-                <a href="https://github.com/AdityaSohal/job-portal-ats/pulls?q=is%3Apr+author%3Ajugrajsingh08+is%3Amerged" target="_blank" rel="noreferrer">My merged PRs <span>↗</span></a>
-              </div>
-            </div>
-            <div class="project-art art-portal" aria-hidden="true">
-              <div class="portal-window">
-                <div class="portal-top"><b>applicants</b><span>filter + sort</span></div>
-                <div class="portal-person"><i>AS</i><span><b>Applicant review</b><small>Backend · shortlisted</small></span><em>82%</em></div>
-                <div class="portal-person"><i>RK</i><span><b>Application received</b><small>Frontend · reviewing</small></span><em>76%</em></div>
-                <div class="portal-person"><i>MK</i><span><b>Profile submitted</b><small>Full stack · new</small></span><em>91%</em></div>
-              </div>
-              <span class="art-caption">BUILT TOGETHER · CONTRIBUTED WITH CARE</span>
-              <span class="art-doodle">✳</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section shell toolkit-section" id="skills">
-      <div class="section-label"><span>03</span><span>TOOLS & FUNDAMENTALS</span></div>
+    <section class="section about-section shell" id="about">
       <div class="section-heading">
-        <div><p class="eyebrow">THE TOOLKIT</p><h2>Things I work <em>with.</em></h2></div>
-        <p class="heading-aside">The technologies and fundamentals I currently use across coursework and projects.</p>
+        <div class="section-index">01 / ABOUT</div>
+        <div class="section-title">
+          <p class="eyebrow">A LITTLE ABOUT ME</p>
+          <h2>Curiosity first.<br><span>Engineering always.</span></h2>
+        </div>
       </div>
-      <div class="toolkit-grid">
-        <div class="toolkit-group"><span class="toolkit-label">LANGUAGES</span><div class="toolkit-items"><span>Java</span><span>SQL</span></div></div>
-        <div class="toolkit-group"><span class="toolkit-label">BACKEND</span><div class="toolkit-items"><span>Spring Boot</span><span>Spring MVC</span><span>Spring Data JPA</span><span>Hibernate</span><span>Node.js</span><span>Express.js</span><span>REST APIs</span></div></div>
-        <div class="toolkit-group"><span class="toolkit-label">FRONTEND</span><div class="toolkit-items"><span>React</span><span>HTML</span><span>CSS</span></div></div>
-        <div class="toolkit-group"><span class="toolkit-label">DATABASES</span><div class="toolkit-items"><span>MySQL</span><span>SQLite</span><span>MongoDB</span></div></div>
-        <div class="toolkit-group"><span class="toolkit-label">TOOLS</span><div class="toolkit-items"><span>Git</span><span>GitHub</span><span>Linux</span><span>VS Code</span><span>IntelliJ IDEA</span></div></div>
-        <div class="toolkit-group"><span class="toolkit-label">CORE CS</span><div class="toolkit-items"><span>DSA</span><span>OOP</span><span>DBMS</span><span>Operating Systems</span><span>Computer Networks</span></div></div>
-      </div>
-    </section>
-
-    <section class="section journey-section" id="journey">
-      <div class="shell">
-        <div class="section-label"><span>04</span><span>THE WORK & THE LEARNING</span></div>
-        <div class="journey-grid">
-          <div class="journey-intro">
-            <p class="eyebrow">MILESTONES</p>
-            <h2>Small steps.<br><em>Real progress.</em></h2>
-            <p>A few moments that shaped how I learn, collaborate, and approach engineering.</p>
-          </div>
-          <div class="timeline">
-            <article class="timeline-item">
-              <div class="timeline-date">2024 — 2028 <span>· CURRENT</span></div>
-              <div class="timeline-body"><h3>B.E. Computer Science Engineering</h3><p>Chitkara Institute of Engineering and Technology. Building foundations in computer science while developing full-stack and backend projects.</p><div class="timeline-tags"><span>8.78 CGPA</span><span>Computer Science</span></div></div>
-            </article>
-            <article class="timeline-item">
-              <div class="timeline-date">2026 <span>· DOCUMENTATION</span></div>
-              <div class="timeline-body"><h3>Documenting the build</h3><p>Recorded the architecture, API behaviour, test approach, deployment setup, and limitations of Second Brain so the implementation stays easy to understand and explain.</p><div class="timeline-tags"><span>Architecture</span><span>API design</span><span>Deployment</span></div></div>
-            </article>
-            <article class="timeline-item">
-              <div class="timeline-date">2026 <span>· TEAM CONTRIBUTION</span></div>
-              <div class="timeline-body"><h3>Job Portal & ATS</h3><p>Contributed backend security and quality improvements through three merged pull requests in a team-owned repository.</p><div class="timeline-tags"><span>3 merged PRs</span><span>Regression testing</span><span>CI</span></div></div>
-            </article>
-          </div>
+      <div class="about-content">
+        <p class="about-lead">I'm a Computer Science Engineering student at Chitkara Institute of Engineering and Technology who enjoys working from the idea all the way to the implementation.</p>
+        <div class="about-detail">
+          <p>My interests are in backend development, APIs, databases, and problem solving. I like understanding why a system works—not just getting it to run once.</p>
+          <p>I learn best by building, testing, debugging, documenting, and improving projects that solve practical problems.</p>
+          <a class="inline-link" href="https://github.com/jugrajsingh08" target="_blank" rel="noreferrer">More about my work on GitHub <span>↗</span></a>
         </div>
       </div>
     </section>
 
-    <section class="section notes-section" id="notes">
+    <section class="section leetcode-section" id="leetcode">
       <div class="shell">
-        <div class="section-label"><span>05</span><span>DOCUMENTATION & FIELD NOTES</span></div>
         <div class="section-heading">
-          <div><p class="eyebrow">NOTES FROM THE BUILD</p><h2>Understand the <em>details.</em></h2></div>
-          <p class="heading-aside">I document what I build so the decisions, trade-offs, and implementation stay explainable.</p>
+          <div class="section-index">02 / PROBLEM SOLVING</div>
+          <div class="section-title">
+            <p class="eyebrow">CONSISTENCY OVER INTENSITY</p>
+            <h2>LeetCode <span>submission history.</span></h2>
+          </div>
+          <a class="section-external" href="https://leetcode.com/u/jugrajsingh08/" target="_blank" rel="noreferrer">View LeetCode profile ↗</a>
         </div>
-        <div class="notes-grid">
-          <a class="note-card" href="https://github.com/jugrajsingh08/second-brain/blob/main/docs/PROJECT_WALKTHROUGH.md" target="_blank" rel="noreferrer">
-            <span class="note-type">PROJECT WALKTHROUGH / 01</span><span class="note-arrow">↗</span>
-            <h3>Inside Second Brain</h3><p>Architecture, entities, API flow, testing, and deployment decisions.</p><span class="note-link">Read the walkthrough</span>
-          </a>
-          <a class="note-card" href="https://github.com/jugrajsingh08/second-brain/blob/main/docs/INTERVIEW_GUIDE.md" target="_blank" rel="noreferrer">
-            <span class="note-type">INTERVIEW NOTES / 02</span><span class="note-arrow">↗</span>
-            <h3>Explaining the engineering</h3><p>A code-grounded guide to the design choices and limitations of the project.</p><span class="note-link">Read the guide</span>
-          </a>
-          <a class="note-card" href="https://github.com/jugrajsingh08/second-brain/blob/main/DEPLOYMENT.md" target="_blank" rel="noreferrer">
-            <span class="note-type">DEPLOYMENT NOTES / 03</span><span class="note-arrow">↗</span>
-            <h3>From local to live</h3><p>How the React frontend, Spring Boot backend, and hosted database fit together.</p><span class="note-link">Read deployment notes</span>
-          </a>
+
+        <div class="leetcode-panel">
+          <div class="leetcode-panel-top">
+            <div>
+              <div class="leetcode-heading"><span class="leetcode-mark">L</span><div><strong>Daily problem-solving activity</strong><small>Public profile · last 12 months</small></div></div>
+            </div>
+            <span class="data-source" id="leetcode-source">Loading profile snapshot…</span>
+          </div>
+
+          <div class="leetcode-stats" aria-label="LeetCode profile statistics">
+            <div class="leetcode-stat"><strong data-stat="solved">—</strong><span>Problems solved</span></div>
+            <div class="leetcode-stat"><strong data-stat="javaSolved">—</strong><span>Java solutions</span></div>
+            <div class="leetcode-stat"><strong data-stat="activeDays">—</strong><span>Active days</span></div>
+            <div class="leetcode-stat"><strong data-stat="maxStreak">—</strong><span>Longest streak</span></div>
+          </div>
+
+          <div class="heatmap-header">
+            <div><strong>Submission calendar</strong><span id="heatmap-total">Daily activity across the year</span></div>
+            <div class="heatmap-legend" aria-label="Activity intensity legend"><span>Less</span><i data-level="0"></i><i data-level="1"></i><i data-level="2"></i><i data-level="3"></i><i data-level="4"></i><span>More</span></div>
+          </div>
+
+          <div class="heatmap-scroll">
+            <div class="heatmap-months" id="leetcode-months" aria-hidden="true"></div>
+            <div class="heatmap-layout">
+              <div class="heatmap-weekdays" aria-hidden="true"><span></span><span>Mon</span><span></span><span>Wed</span><span></span><span>Fri</span><span></span></div>
+              <div class="heatmap-grid" id="leetcode-grid" role="grid" aria-label="LeetCode daily submission history"></div>
+            </div>
+          </div>
+          <p class="heatmap-footnote" id="leetcode-status">Activity is based on the public LeetCode calendar. Each square represents one day.</p>
         </div>
       </div>
     </section>
 
-    <section class="section recognition-section" id="recognition">
-      <div class="shell recognition-grid">
-        <div><div class="section-label"><span>06</span><span>RECOGNITION</span></div><p class="eyebrow">A MILESTONE WORTH KEEPING</p><h2>Adobe University<br><em>Hackathon 2026.</em></h2></div>
-        <div class="recognition-card"><span class="recognition-symbol">✳</span><span class="recognition-status">ADVANCED TO ROUND 3</span><h3>Development Round</h3><p>Proposed a digital platform to help small businesses identify gaps in online brand visibility and discover actionable ways to improve customer engagement.</p><span class="recognition-footer">IDEA → PROBLEM → PROPOSED SOLUTION</span></div>
+    <section class="section projects-section shell" id="projects">
+      <div class="section-heading">
+        <div class="section-index">03 / SELECTED WORK</div>
+        <div class="section-title">
+          <p class="eyebrow">THINGS I'VE BUILT & CONTRIBUTED TO</p>
+          <h2>Projects with a purpose.</h2>
+        </div>
+        <p class="section-description">A few things I've built, tested, and improved while learning how real applications fit together.</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card project-card-featured">
+          <div class="project-preview preview-brain" aria-hidden="true">
+            <div class="preview-browser">
+              <div class="preview-browserbar"><span></span><span></span><span></span><b>second-brain / workspace</b></div>
+              <div class="preview-app">
+                <div class="preview-sidebar"><b>SB</b><i></i><i></i><i></i><i></i></div>
+                <div class="preview-note"><small>MY WORKSPACE / NOTES</small><strong>Spring Boot<br>Revision Notes</strong><i></i><i></i><i class="short"></i><div class="preview-tag">Dependency Injection</div></div>
+              </div>
+            </div>
+            <span class="preview-label">CAPTURE · ORGANISE · FIND</span>
+          </div>
+          <div class="project-body">
+            <div class="project-kicker"><span>01 — FULL-STACK APPLICATION</span><span class="live-status"><i></i> LIVE DEMO</span></div>
+            <h3>Second Brain</h3>
+            <p class="project-subtitle">A personal knowledge operating system</p>
+            <p>A knowledge-management app for creating, organising, tagging, and searching notes through a React interface and a Java Spring Boot API.</p>
+            <ul class="project-facts">
+              <li><strong>8 REST endpoints</strong> for notes, tags, search, and health.</li>
+              <li><strong>14 JUnit tests</strong> covering backend API workflows.</li>
+              <li>Many-to-many note–tag mapping with JPA/Hibernate.</li>
+            </ul>
+            <div class="project-tags"><span>Java 17</span><span>Spring Boot</span><span>JPA / Hibernate</span><span>React</span><span>MySQL</span></div>
+            <div class="project-links">
+              <a href="https://second-brain-uday-e0e2.vercel.app" target="_blank" rel="noreferrer">Live demo ↗</a>
+              <a href="https://github.com/jugrajsingh08/second-brain" target="_blank" rel="noreferrer">Source code ↗</a>
+              <a href="https://github.com/jugrajsingh08/second-brain/blob/main/docs/PROJECT_WALKTHROUGH.md" target="_blank" rel="noreferrer">Walkthrough ↗</a>
+            </div>
+            <p class="project-note">The demo is a shared workspace; authentication and per-user data isolation are not implemented.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-preview preview-metrics" aria-hidden="true">
+            <div class="metrics-preview">
+              <div class="metrics-preview-head"><b>CAMPAIGN OVERVIEW</b><span>LAST 30 DAYS</span></div>
+              <div class="metrics-preview-cards"><i><small>IMPORT</small><b>CSV</b></i><i><small>METRIC</small><b>CTR</b></i><i><small>DATA</small><b>SQL</b></i></div>
+              <div class="metrics-preview-chart"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+              <div class="metrics-preview-legend"><i></i> validated campaign data</div>
+            </div>
+            <span class="preview-label">IMPORT → VALIDATE → ANALYSE</span>
+          </div>
+          <div class="project-body">
+            <div class="project-kicker"><span>02 — DATA & ANALYTICS</span><span class="live-status"><i></i> LIVE DEMO</span></div>
+            <h3>Media Metrics</h3>
+            <p class="project-subtitle">Campaign data into useful signals</p>
+            <p>A campaign analytics dashboard that imports CSV data, validates records, and calculates performance metrics such as CTR and CPC.</p>
+            <ul class="project-facts">
+              <li>Handles CSV imports up to <strong>10,000 rows</strong>.</li>
+              <li><strong>Atomic SQLite transactions</strong> prevent partial imports.</li>
+              <li>CSV and HTTP API test coverage with campaign filters.</li>
+            </ul>
+            <div class="project-tags"><span>React</span><span>Node.js</span><span>SQLite</span><span>CSV</span><span>Testing</span></div>
+            <div class="project-links">
+              <a href="https://media-metrics.onrender.com/" target="_blank" rel="noreferrer">Live demo ↗</a>
+              <a href="https://github.com/jugrajsingh08/media-metrics" target="_blank" rel="noreferrer">Source code ↗</a>
+            </div>
+            <p class="project-note">Hosted free-tier data may reset after service restarts; use Load demo data to repopulate.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-preview preview-portal" aria-hidden="true">
+            <div class="portal-preview">
+              <div class="portal-preview-head"><b>Applicants</b><span>FILTER + SORT</span></div>
+              <div class="portal-preview-row"><i>AS</i><span><b>Applicant review</b><small>Backend · shortlisted</small></span><em>82%</em></div>
+              <div class="portal-preview-row"><i>RK</i><span><b>Application received</b><small>Frontend · reviewing</small></span><em>76%</em></div>
+              <div class="portal-preview-row"><i>MK</i><span><b>Profile submitted</b><small>Full stack · new</small></span><em>91%</em></div>
+            </div>
+            <span class="preview-label">TEAM PROJECT · BACKEND CONTRIBUTION</span>
+          </div>
+          <div class="project-body">
+            <div class="project-kicker"><span>03 — TEAM PROJECT</span><span class="live-status"><i></i> LIVE DEMO</span></div>
+            <h3>Job Portal & ATS</h3>
+            <p class="project-subtitle">A contribution to a recruitment platform</p>
+            <p>A team-built recruitment platform with candidate, recruiter, and admin workflows. My contributions focused on backend input-hardening and regression coverage.</p>
+            <ul class="project-facts">
+              <li><strong>3 merged pull requests</strong> in the team repository.</li>
+              <li>Query sanitisation, skill input handling, and CSV formula-injection protection.</li>
+              <li>Regression tests and backend CI improvements.</li>
+            </ul>
+            <div class="project-tags"><span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>JWT</span></div>
+            <div class="project-links">
+              <a href="https://job-portal-ats-two.vercel.app/" target="_blank" rel="noreferrer">Live demo ↗</a>
+              <a href="https://github.com/AdityaSohal/job-portal-ats" target="_blank" rel="noreferrer">Team repository ↗</a>
+              <a href="https://github.com/AdityaSohal/job-portal-ats/pulls?q=is%3Apr+author%3Ajugrajsingh08+is%3Amerged" target="_blank" rel="noreferrer">My merged PRs ↗</a>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
-    <section class="contact-section shell" id="contact">
-      <div class="contact-decoration" aria-hidden="true">✳</div>
-      <p class="eyebrow">HAVE SOMETHING INTERESTING IN MIND?</p>
-      <h2>Let's build something<br><em>that matters.</em></h2>
-      <p class="contact-copy">I'm interested in software engineering internships, collaborative projects, and opportunities to learn through real engineering work.</p>
-      <div class="contact-actions">
-        <a class="button button-primary" href="mailto:jugraj24by7@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
-        <a class="button button-outline" href="https://www.linkedin.com/in/jugrajsingh08/" target="_blank" rel="noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+    <section class="section skills-section" id="skills">
+      <div class="shell">
+        <div class="section-heading">
+          <div class="section-index">04 / TECHNICAL TOOLKIT</div>
+          <div class="section-title">
+            <p class="eyebrow">SKILLS & FUNDAMENTALS</p>
+            <h2>Tools I work with.</h2>
+          </div>
+        </div>
+        <div class="toolkit-grid">
+          <div class="toolkit-group"><span class="toolkit-label">LANGUAGES</span><div class="toolkit-items"><span>Java</span><span>SQL</span></div></div>
+          <div class="toolkit-group"><span class="toolkit-label">BACKEND</span><div class="toolkit-items"><span>Spring Boot</span><span>Spring MVC</span><span>Spring Data JPA</span><span>Hibernate</span><span>Node.js</span><span>Express.js</span><span>REST APIs</span></div></div>
+          <div class="toolkit-group"><span class="toolkit-label">FRONTEND</span><div class="toolkit-items"><span>React</span><span>HTML</span><span>CSS</span></div></div>
+          <div class="toolkit-group"><span class="toolkit-label">DATABASES</span><div class="toolkit-items"><span>MySQL</span><span>SQLite</span><span>MongoDB</span></div></div>
+          <div class="toolkit-group"><span class="toolkit-label">TOOLS</span><div class="toolkit-items"><span>Git</span><span>GitHub</span><span>Linux</span><span>VS Code</span><span>IntelliJ IDEA</span></div></div>
+          <div class="toolkit-group"><span class="toolkit-label">CORE CS</span><div class="toolkit-items"><span>DSA</span><span>OOP</span><span>DBMS</span><span>Operating Systems</span><span>Computer Networks</span></div></div>
+        </div>
       </div>
-      <div class="contact-footnote"><span>BASED IN INDIA</span><span>OPEN TO SOFTWARE ENGINEERING OPPORTUNITIES</span></div>
+    </section>
+
+    <section class="section journey-section shell" id="journey">
+      <div class="section-heading">
+        <div class="section-index">05 / MILESTONES</div>
+        <div class="section-title">
+          <p class="eyebrow">THE WORK & THE LEARNING</p>
+          <h2>Progress, not noise.</h2>
+        </div>
+      </div>
+      <div class="journey-grid">
+        <article class="journey-card">
+          <span class="journey-date">2024—2028 · EDUCATION</span>
+          <h3>B.E. Computer Science Engineering</h3>
+          <p>Chitkara Institute of Engineering and Technology. Building foundations in computer science while developing backend and full-stack projects.</p>
+          <span class="journey-chip">8.78 CGPA</span>
+        </article>
+        <article class="journey-card">
+          <span class="journey-date">2026 · HACKATHON</span>
+          <h3>Adobe University Hackathon</h3>
+          <p>Advanced to Round 3 (Development Round) with a proposed platform to identify online brand-visibility gaps for small businesses and recommend customer-engagement improvements.</p>
+          <span class="journey-chip">Round 3</span>
+        </article>
+        <article class="journey-card">
+          <span class="journey-date">2026 · TEAM CONTRIBUTION</span>
+          <h3>Job Portal & ATS</h3>
+          <p>Contributed backend security and quality improvements through three merged pull requests in a team-owned repository.</p>
+          <span class="journey-chip">3 merged PRs</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="shell contact-inner">
+        <div>
+          <p class="eyebrow">HAVE AN OPPORTUNITY OR A GOOD PROBLEM?</p>
+          <h2>Let's build<br><span>something useful.</span></h2>
+          <p>I'm interested in software engineering internships, collaborative projects, and opportunities to learn through real engineering work.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="button button-primary" href="mailto:jugraj24by7@gmail.com">Email me ↗</a>
+          <a class="button button-light" href="https://www.linkedin.com/in/jugrajsingh08/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a class="button button-light" href="https://github.com/jugrajsingh08" target="_blank" rel="noreferrer">GitHub ↗</a>
+        </div>
+      </div>
     </section>
   </main>
 
   <footer class="footer">
     <div class="shell footer-inner">
-      <a class="brand" href="#top"><span class="brand-mark">j.</span><span class="brand-name">jugraj singh<span class="brand-period">.</span></span></a>
-      <span class="footer-note">Made with curiosity, patience & a lot of debugging.</span>
-      <div class="footer-links"><a href="https://github.com/jugrajsingh08" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/jugrajsingh08/" target="_blank" rel="noreferrer">LinkedIn ↗</a><span>© <span id="year">2026</span></span></div>
+      <a class="brand" href="#top"><span class="brand-monogram">JS</span><span class="brand-name">Jugraj Singh<span>.</span></span></a>
+      <span class="footer-note">Designed with care. Built with code.</span>
+      <span class="footer-copy">© <span id="year">2026</span> Jugraj Singh</span>
     </div>
   </footer>
 </body>
