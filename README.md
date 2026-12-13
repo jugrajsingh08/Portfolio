@@ -1,25 +1,39 @@
 # Jugraj Singh — Portfolio
 
-A responsive, single-page portfolio highlighting my software projects, technical focus, and engineering contributions.
+**Live website:** https://jugrajsingh08.github.io/Portfolio/
+
+A responsive, editorial-style portfolio showcasing my selected projects, engineering contributions, milestones, and project documentation.
+
+## Design
+
+- Warm paper-and-ink visual system with custom typography and CSS project illustrations.
+- Responsive navigation, active-section highlighting, and reading progress indicator.
+- Optional **Sketch / Clean** mode.
+- Reduced-motion support and keyboard-visible focus states.
+- No framework, build step, or third-party JavaScript dependency.
 
 ## Preview locally
-
-No build tools or package installation are required.
 
 1. Clone this repository.
 2. Open `index.html` in a browser.
 
+## Validation
+
+GitHub Actions checks:
+- JavaScript syntax.
+- Required static assets and in-page navigation targets.
+- Three featured project entries.
+- The six existing Skills categories and exact skill entries.
+
 ## Publish with GitHub Pages
 
-One-time repository-owner setup:
+The repository uses GitHub Actions for deployment.
 
-1. Open **Settings → Pages** in this repository.
+1. Open **Settings → Pages**.
 2. Under **Build and deployment → Source**, select **GitHub Actions**.
 3. Save the setting.
 
-The `.github/workflows/deploy-pages.yml` workflow then publishes the static site whenever `main` is updated. The first deployment will create the `github-pages` environment and publish the site at `https://jugrajsingh08.github.io/Portfolio/`.
-
-If the workflow has already failed before Pages was enabled, push a small README change or rerun the workflow after saving the setting.
+The `.github/workflows/deploy-pages.yml` workflow validates and publishes the static site whenever `main` is updated.
 
 ## Featured work
 
@@ -34,4 +48,4 @@ If the workflow has already failed before Pages was enabled, push a small README
 - LinkedIn: https://www.linkedin.com/in/jugrajsingh08/
 - Email: jugraj24by7@gmail.com
 
-The live Second Brain demo is a shared workspace without authentication; the portfolio clearly notes this limitation.
+The Second Brain live demo is a shared workspace; authentication and per-user data isolation are not implemented.
