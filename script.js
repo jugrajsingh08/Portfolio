@@ -1,6 +1,7 @@
 const navToggle = document.querySelector('.nav-toggle');
 const navLinks = document.querySelector('.nav-links');
 const progressBar = document.querySelector('.reading-progress span');
+const scrollContainer = document.querySelector('.portfolio-scroll');
 
 function closeNavigation() {
   if (!navToggle || !navLinks) return;
@@ -25,11 +26,14 @@ if (navToggle && navLinks) {
 
 function updateProgress() {
   if (!progressBar) return;
-  const scrollable = document.documentElement.scrollHeight - window.innerHeight;
-  const ratio = scrollable > 0 ? window.scrollY / scrollable : 0;
+  const viewport = scrollContainer || document.documentElement;
+  const scrollable = viewport.scrollHeight - (scrollContainer ? scrollContainer.clientHeight : window.innerHeight);
+  const offset = scrollContainer ? scrollContainer.scrollTop : window.scrollY;
+  const ratio = scrollable > 0 ? offset / scrollable : 0;
   progressBar.style.width = String(Math.min(100, Math.max(0, ratio * 100))) + '%';
 }
-window.addEventListener('scroll', updateProgress, { passive: true });
+if (scrollContainer) scrollContainer.addEventListener('scroll', updateProgress, { passive: true });
+else window.addEventListener('scroll', updateProgress, { passive: true });
 window.addEventListener('resize', updateProgress);
 updateProgress();
 
@@ -45,7 +49,7 @@ if ('IntersectionObserver' in window && sections.length && sectionLinks.length) 
         else link.removeAttribute('aria-current');
       });
     });
-  }, { rootMargin: '-25% 0px -65% 0px' });
+  }, { root: scrollContainer || null, rootMargin: '-25% 0px -65% 0px' });
   sections.forEach((section) => observer.observe(section));
 }
 
