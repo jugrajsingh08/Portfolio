@@ -1,0 +1,99 @@
+name: Refresh LeetCode activity snapshot
+
+on:
+  schedule:
+    - cron: '25 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-leetcode
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out portfolio
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Fetch public LeetCode profile calendar
+        run: |
+          node --input-type=module <<'NODE'
+          import { readFile, writeFile } from 'node:fs/promises';
+
+          const username = 'jugrajsingh08';
+          const query = `
+            query userPortfolioStats($username: String!) {
+              matchedUser(username: $username) {
+                submitStats { acSubmissionNum { difficulty count } }
+                userCalendar { streak totalActiveDays submissionCalendar }
+              }
+            }
+          `;
+
+          const endpoint = new URL('https://leetcode.com/graphql');
+          endpoint.searchParams.set('query', query);
+          endpoint.searchParams.set('variables', JSON.stringify({ username }));
+
+          const response = await fetch(endpoint, {
+            headers: {
+              accept: 'application/json',
+              'user-agent': 'Jugraj-Portfolio-LeetCode-Calendar/1.0',
+              referer: 'https://leetcode.com/',
+            },
+          });
+
+          if (!response.ok) {
+            throw new Error(`LeetCode returned HTTP ${response.status}`);
+          }
+
+          const payload = await response.json();
+          const user = payload?.data?.matchedUser;
+          if (!user) {
+            throw new Error(payload?.errors?.[0]?.message ?? 'Public LeetCode profile was not returned');
+          }
+
+          const accepted = user.submitStats?.acSubmissionNum ?? [];
+          const solved = accepted.find((item) => item.difficulty === 'All')?.count;
+          const calendar = JSON.parse(user.userCalendar?.submissionCalendar ?? '{}');
+          const totalActiveDays = Number(user.userCalendar?.totalActiveDays);
+          const maxStreak = Number(user.userCalendar?.streak);
+
+          if (!Number.isInteger(solved) || solved <= 0) throw new Error('Invalid solved-problem count');
+          if (!Number.isInteger(totalActiveDays) || totalActiveDays <= 0) throw new Error('Invalid active-day count');
+          if (!Number.isInteger(maxStreak) || maxStreak < 0) throw new Error('Invalid streak value');
+          if (!calendar || Object.keys(calendar).length < 150) throw new Error('LeetCode returned an incomplete activity calendar');
+
+          const now = new Date();
+          const snapshot = {
+            username,
+            source: 'LeetCode public profile calendar',
+            updatedAt: now.toISOString(),
+            asOfDate: now.toISOString().slice(0, 10),
+            stats: { solved, totalActiveDays, maxStreak },
+            submissionCalendar: calendar,
+          };
+
+          await writeFile('leetcode-calendar.json', JSON.stringify(snapshot, null, 2) + '\n');
+          console.log(`Updated ${Object.keys(calendar).length} active dates; ${solved} solved problems; ${totalActiveDays} active days.`);
+          NODE
+
+      - name: Commit refreshed activity snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add leetcode-calendar.json
+          if git diff --cached --quiet; then
+            echo "LeetCode snapshot has not changed; no commit needed."
+            exit 0
+          fi
+          git commit -m "chore: refresh LeetCode activity snapshot"
+          git push
