@@ -903,3 +903,23 @@ body {
 @media (max-width: 760px) {
   .preview-authentic-jobportal img { max-height: 460px; }
 }
+
+
+/* Honest status for demos gated by provider authentication */
+.access-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #e4c58d;
+  font: 8px var(--mono);
+  letter-spacing: .06em;
+  white-space: nowrap;
+}
+.access-status i {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #d6ad65;
+  box-shadow: 0 0 0 3px rgba(214,173,101,.1);
+}
