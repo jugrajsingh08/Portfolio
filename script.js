@@ -124,7 +124,7 @@ function renderLeetCodeHeatmap(profile) {
       const level = intensityLevel(count);
       const dateText = formatActivityDate(date);
       const label = count === 1 ? '1 submission' : count + ' submissions';
-      return '<span class="heatmap-day" role="gridcell" data-level="' + level +
+      return '<span class="heatmap-day" role="gridcell" tabindex="0" data-level="' + level +
         '" title="' + dateText + ': ' + label +
         '" aria-label="' + dateText + ': ' + label + '"></span>';
     }).join('');
