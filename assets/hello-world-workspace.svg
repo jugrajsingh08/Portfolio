@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 680" role="img" aria-labelledby="title desc">
+  <title id="title">Hello, World developer workspace</title>
+  <desc id="desc">A clean desk with a laptop displaying Hello, World, programming books, a plant and a coffee mug.</desc>
+  <defs>
+    <linearGradient id="desk" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#e6ebe5"/>
+      <stop offset="1" stop-color="#dbe3dc"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#182b27"/>
+      <stop offset="1" stop-color="#243c35"/>
+    </linearGradient>
+    <linearGradient id="laptop" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#d8dedb"/>
+      <stop offset="1" stop-color="#9aa8a1"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+
+  <rect x="16" y="16" width="1088" height="648" rx="26" fill="#eef2ed"/>
+  <circle cx="940" cy="134" r="110" fill="#dce7df"/>
+  <circle cx="180" cy="512" r="130" fill="#e4eadf"/>
+  <path d="M30 500 C220 464 400 514 580 496 S920 480 1090 510 V650 H30Z" fill="url(#desk)"/>
+  <ellipse cx="564" cy="548" rx="390" ry="36" fill="#64766c" opacity=".18" filter="url(#shadow)"/>
+
+  <!-- Window and plant -->
+  <rect x="830" y="70" width="210" height="235" rx="8" fill="#d5e2d9"/>
+  <path d="M935 70 V305 M830 188 H1040" stroke="#f8faf6" stroke-width="12"/>
+  <path d="M858 150 Q900 96 930 145 Q962 83 1003 148" fill="none" stroke="#b3c8b8" stroke-width="4" opacity=".8"/>
+  <path d="M1010 430 C1000 330 1027 267 1052 225" fill="none" stroke="#557960" stroke-width="7" stroke-linecap="round"/>
+  <path d="M1037 320 C980 290 965 260 981 239 C1016 242 1039 275 1037 320Z" fill="#6d9274"/>
+  <path d="M1042 280 C1086 247 1091 209 1069 194 C1039 211 1030 247 1042 280Z" fill="#4f795d"/>
+  <path d="M1020 368 C970 350 946 320 960 297 C995 302 1018 331 1020 368Z" fill="#789b7c"/>
+  <path d="M1050 242 C1091 218 1101 179 1080 165 C1048 182 1038 215 1050 242Z" fill="#5f8869"/>
+  <path d="M1032 427 C1000 425 975 420 960 407 L959 445 H1042Z" fill="#c7bfae"/>
+  <path d="M954 407 Q1002 420 1045 407 L1036 470 Q1002 493 966 470Z" fill="#b9c9bc"/>
+  <path d="M954 407 Q1000 424 1045 407" fill="none" stroke="#6f8c76" stroke-width="5"/>
+
+  <!-- Books -->
+  <g transform="translate(90 430)">
+    <rect x="0" y="82" width="270" height="44" rx="7" fill="#315d4b"/>
+    <rect x="9" y="87" width="252" height="3" fill="#8ca794" opacity=".8"/>
+    <text x="24" y="116" fill="#f3f6ef" font-family="Arial, sans-serif" font-size="17" font-weight="700">JAVA  ·  SPRING BOOT</text>
+    <rect x="22" y="35" width="245" height="48" rx="6" fill="#f8f8f1" stroke="#c5d0c8" stroke-width="2"/>
+    <path d="M36 39 V79" stroke="#77917f" stroke-width="5"/>
+    <text x="58" y="66" fill="#354d3d" font-family="Arial, sans-serif" font-size="18" font-weight="700">CLEAN CODE</text>
+    <rect x="40" y="-4" width="214" height="40" rx="5" fill="#b9cbbd"/>
+    <path d="M55 1 V31" stroke="#6d8d77" stroke-width="5"/>
+    <text x="76" y="22" fill="#2f4b39" font-family="Arial, sans-serif" font-size="15" font-weight="700">DATA STRUCTURES</text>
+  </g>
+
+  <!-- Laptop body -->
+  <g>
+    <rect x="350" y="145" width="520" height="340" rx="18" fill="#7e8d85" opacity=".2"/>
+    <rect x="362" y="132" width="500" height="335" rx="18" fill="#26312d"/>
+    <rect x="376" y="146" width="472" height="305" rx="9" fill="url(#screen)"/>
+    <rect x="376" y="146" width="472" height="305" rx="9" fill="none" stroke="#63766a" stroke-width="2"/>
+    <circle cx="612" cy="139" r="3" fill="#6d8275"/>
+    <text x="413" y="213" fill="#95b69d" font-family="monospace" font-size="17">~/portfolio/hello-world.java</text>
+    <path d="M413 232 H807" stroke="#5a7664" stroke-width="1" opacity=".75"/>
+    <text x="415" y="294" fill="#a6c6ad" font-family="monospace" font-size="24">public class HelloWorld {</text>
+    <text x="447" y="341" fill="#f1f4ec" font-family="monospace" font-size="24">public static void main</text>
+    <text x="447" y="373" fill="#f1f4ec" font-family="monospace" font-size="24">(String[] args) {</text>
+    <text x="480" y="415" fill="#e2c78e" font-family="monospace" font-size="25">"Hello, World!"</text>
+    <text x="415" y="439" fill="#a6c6ad" font-family="monospace" font-size="24">}</text>
+    <path d="M330 482 L894 482 L944 535 Q947 548 926 551 H289 Q269 548 277 535Z" fill="url(#laptop)" stroke="#84938b" stroke-width="3"/>
+    <path d="M330 482 H894 L914 521 H311Z" fill="#c8d1cb"/>
+    <path d="M550 489 H677 L686 497 H542Z" fill="#a3b0a8"/>
+    <g stroke="#9aa8a0" stroke-width="2" opacity=".75">
+      <path d="M365 495 H870 M356 505 H882 M343 515 H896"/>
+    </g>
+  </g>
+
+  <!-- Coffee mug -->
+  <g transform="translate(924 470)">
+    <path d="M0 0 H112 L102 98 Q57 116 12 98Z" fill="#f7f6ef" stroke="#c8cec5" stroke-width="3"/>
+    <path d="M112 22 C162 10 166 72 108 75" fill="none" stroke="#c8cec5" stroke-width="12"/>
+    <ellipse cx="56" cy="2" rx="56" ry="12" fill="#d2d9d0"/>
+    <ellipse cx="56" cy="1" rx="43" ry="7" fill="#5d7064"/>
+    <path d="M34 -20 C20 -42 48 -47 34 -69 M67 -22 C52 -44 80 -50 66 -72" fill="none" stroke="#96a79b" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  </g>
+
+  <!-- Small code-card detail -->
+  <g transform="translate(85 100)">
+    <rect width="185" height="106" rx="10" fill="#fbfcf8" stroke="#d5ddd6" stroke-width="2"/>
+    <circle cx="17" cy="17" r="4" fill="#b7c9b9"/>
+    <circle cx="31" cy="17" r="4" fill="#d6c69f"/>
+    <circle cx="45" cy="17" r="4" fill="#d2a99a"/>
+    <path d="M18 46 H80 M18 63 H139 M18 80 H104" stroke="#8ea493" stroke-width="5" stroke-linecap="round"/>
+    <path d="M94 46 H162" stroke="#c1cbbf" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>
