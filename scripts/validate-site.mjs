@@ -5,8 +5,9 @@ const html = readFileSync('index.html', 'utf8');
 const css = readFileSync('styles.css', 'utf8');
 const js = readFileSync('script.js', 'utf8');
 const history = JSON.parse(readFileSync('leetcode-calendar.json', 'utf8'));
+const refreshWorkflow = readFileSync('.github/workflows/refresh-leetcode.yml', 'utf8');
 
-for (const file of ['index.html', 'styles.css', 'script.js', 'favicon.svg', 'assets/hello-world-workspace.svg', 'leetcode-calendar.json']) {
+for (const file of ['index.html', 'styles.css', 'script.js', 'favicon.svg', 'assets/hello-world-workspace.svg', 'leetcode-calendar.json', '.github/workflows/refresh-leetcode.yml']) {
   assert.ok(existsSync(file), 'Missing required site asset: ' + file);
 }
 
@@ -44,5 +45,7 @@ assert.ok(css.includes('.heatmap-day[data-level="4"]'), 'Heatmap intensity style
 assert.ok(history.username === 'jugrajsingh08', 'LeetCode snapshot must belong to the expected public username.');
 assert.ok(Object.keys(history.submissionCalendar ?? {}).length >= 200, 'LeetCode snapshot should contain a full-year activity history.');
 assert.ok(history.stats?.solved > 0 && history.stats?.totalActiveDays > 0, 'LeetCode snapshot statistics must be populated.');
+assert.ok(/^\\d{4}-\\d{2}-\\d{2}$/.test(history.asOfDate ?? ''), 'LeetCode snapshot must declare its chart end date.');
+assert.ok(refreshWorkflow.includes('schedule:') && refreshWorkflow.includes('leetcode.com/graphql'), 'LeetCode calendar must refresh on a schedule from the public profile query.');
 
 console.log('Portfolio validation passed: assets, in-page links, three projects, LeetCode history, and all 25 existing skills.');
