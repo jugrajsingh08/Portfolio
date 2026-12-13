@@ -6,10 +6,10 @@ const css = readFileSync('styles.css', 'utf8');
 const js = readFileSync('script.js', 'utf8');
 
 for (const file of ['index.html', 'styles.css', 'script.js', 'favicon.svg']) {
-  assert.ok(existsSync(file), `Missing required site asset: ${file}`);
+  assert.ok(existsSync(file), \`Missing required site asset: \${file}\`);
 }
 
-const ids = new Set([...html.matchAll(/\\bid="([^"]+)"/g)].map((match) => match[1]));
+const ids = new Set([...html.matchAll(/\bid="([^"]+)"/g)].map((match) => match[1]));
 const fragmentLinks = [...html.matchAll(/href="#([^"]+)"/g)].map((match) => match[1]);
 const missingTargets = fragmentLinks.filter((target) => !ids.has(target));
 assert.deepEqual(missingTargets, [], 'Every in-page navigation link must target an existing element.');
@@ -17,11 +17,11 @@ assert.deepEqual(missingTargets, [], 'Every in-page navigation link must target 
 const projects = html.match(/class="project-entry(?: project-entry-featured)?"/g) ?? [];
 assert.equal(projects.length, 3, 'The portfolio should show exactly three featured project entries.');
 
-const skillsSection = html.match(/<section[^>]*id="skills"[\\s\\S]*?<\\/section>/)?.[0];
+const skillsSection = html.match(/<section[^>]*id="skills"[\s\S]*?<\/section>/)?.[0];
 assert.ok(skillsSection, 'Skills section must exist.');
-const skillGroups = [...skillsSection.matchAll(/<div class="toolkit-items">([\\s\\S]*?)<\\/div>/g)];
+const skillGroups = [...skillsSection.matchAll(/<div class="toolkit-items">([\s\S]*?)<\/div>/g)];
 const actualSkills = skillGroups.flatMap((group) =>
-  [...group[1].matchAll(/<span>([^<]+)<\\/span>/g)].map((match) => match[1]),
+  [...group[1].matchAll(/<span>([^<]+)<\/span>/g)].map((match) => match[1]),
 );
 const expectedSkills = [
   'Java', 'SQL',
