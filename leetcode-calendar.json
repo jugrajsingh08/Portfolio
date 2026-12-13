@@ -5,7 +5,8 @@
   "stats": {
     "solved": 252,
     "totalActiveDays": 267,
-    "maxStreak": 166
+    "maxStreak": 166,
+    "javaSolved": 245
   },
   "submissionCalendar": {
     "1765584000": 1,
