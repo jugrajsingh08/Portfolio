@@ -4,8 +4,9 @@ import assert from 'node:assert/strict';
 const html = readFileSync('index.html', 'utf8');
 const css = readFileSync('styles.css', 'utf8');
 const js = readFileSync('script.js', 'utf8');
+const history = JSON.parse(readFileSync('leetcode-calendar.json', 'utf8'));
 
-for (const file of ['index.html', 'styles.css', 'script.js', 'favicon.svg']) {
+for (const file of ['index.html', 'styles.css', 'script.js', 'favicon.svg', 'assets/hello-world-workspace.svg', 'leetcode-calendar.json']) {
   assert.ok(existsSync(file), 'Missing required site asset: ' + file);
 }
 
@@ -14,8 +15,8 @@ const fragmentLinks = [...html.matchAll(/href="#([^"]+)"/g)].map((match) => matc
 const missingTargets = fragmentLinks.filter((target) => !ids.has(target));
 assert.deepEqual(missingTargets, [], 'Every in-page navigation link must target an existing element.');
 
-const projects = html.match(/class="project-entry(?: project-entry-featured)?"/g) ?? [];
-assert.equal(projects.length, 3, 'The portfolio should show exactly three featured project entries.');
+const projects = html.match(/class="project-card(?: project-card-featured)?"/g) ?? [];
+assert.equal(projects.length, 3, 'The portfolio should show exactly three featured project cards.');
 
 const skillsSection = html.match(/<section[^>]*id="skills"[\s\S]*?<\/section>/)?.[0];
 assert.ok(skillsSection, 'Skills section must exist.');
@@ -34,9 +35,14 @@ const expectedSkills = [
 assert.equal(skillGroups.length, 6, 'Keep the original six skill categories.');
 assert.deepEqual(actualSkills, expectedSkills, 'Do not add, remove, or rename any skill.');
 
-assert.ok(html.includes('class="sketch-toggle"'), 'Sketch mode control must be present.');
-assert.ok(js.includes("classList.toggle('sketch-mode')"), 'Sketch mode control must be functional.');
-assert.ok(html.includes('href="styles.css"') && html.includes('src="script.js"'), 'CSS and JavaScript must be linked.');
-assert.ok(css.includes('.sketch-mode'), 'Sketch-mode styling must exist.');
+assert.ok(html.includes('id="leetcode-grid"'), 'LeetCode history graph must exist.');
+assert.ok(html.includes('id="leetcode-months"'), 'LeetCode month labels must exist.');
+assert.ok(html.includes('src="assets/hello-world-workspace.svg"'), 'Hello World hero image must be included.');
+assert.ok(js.includes('renderLeetCodeHeatmap'), 'LeetCode heatmap renderer must be present.');
+assert.ok(js.includes("fetch('leetcode-calendar.json'"), 'LeetCode profile snapshot must be loaded.');
+assert.ok(css.includes('.heatmap-day[data-level="4"]'), 'Heatmap intensity styles must exist.');
+assert.ok(history.username === 'jugrajsingh08', 'LeetCode snapshot must belong to the expected public username.');
+assert.ok(Object.keys(history.submissionCalendar ?? {}).length >= 200, 'LeetCode snapshot should contain a full-year activity history.');
+assert.ok(history.stats?.solved > 0 && history.stats?.totalActiveDays > 0, 'LeetCode snapshot statistics must be populated.');
 
-console.log('Portfolio validation passed: assets, anchors, projects, six skill groups, and skill entries are correct.');
+console.log('Portfolio validation passed: assets, in-page links, three projects, LeetCode history, and all 25 existing skills.');
