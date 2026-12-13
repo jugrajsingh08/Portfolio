@@ -14,7 +14,7 @@ A responsive personal portfolio featuring my selected software projects, verifie
 
 ## LeetCode activity
 
-The site reads `leetcode-calendar.json`, a snapshot of the public LeetCode calendar for `jugrajsingh08`. The heatmap is based on daily submission counts, not generated sample values. The snapshot includes the profile's solved count, Java-specific solved count, active days, and maximum streak. Refresh the JSON snapshot when the public profile data changes.
+The site reads `leetcode-calendar.json`, a daily snapshot of the public LeetCode calendar for `jugrajsingh08`. The heatmap is based on actual daily submission counts, not generated sample values. GitHub Actions refreshes the snapshot once per day from LeetCode's public GraphQL profile query. If LeetCode is temporarily unavailable or changes that undocumented query, the last successful snapshot remains available.
 
 ## Preview locally
 
