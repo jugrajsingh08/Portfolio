@@ -85,8 +85,11 @@ function renderLeetCodeHeatmap(profile) {
   }
 
   const activity = new Map(entries.map(([timestamp, count]) => [timestamp, count]));
-  const firstDate = new Date(entries[0][0] * 1000);
-  const lastDate = new Date(entries[entries.length - 1][0] * 1000);
+  const lastDate = profile.asOfDate
+    ? new Date(profile.asOfDate + 'T00:00:00Z')
+    : new Date(entries[entries.length - 1][0] * 1000);
+  const firstDate = new Date(lastDate);
+  firstDate.setUTCDate(firstDate.getUTCDate() - 364);
   const dayMs = 24 * 60 * 60 * 1000;
   const firstWeek = new Date(firstDate);
   firstWeek.setUTCDate(firstWeek.getUTCDate() - ((firstWeek.getUTCDay() + 6) % 7));
@@ -144,9 +147,13 @@ async function loadLeetCodeHistory() {
     if (!response.ok) throw new Error('Could not load the saved LeetCode calendar.');
     const profile = await response.json();
 
+    const totalSubmissions = Object.values(profile.submissionCalendar ?? {}).reduce(
+      (total, count) => total + Number(count || 0),
+      0,
+    );
     const values = {
       solved: profile.stats?.solved,
-      javaSolved: profile.stats?.javaSolved,
+      submissions: totalSubmissions,
       activeDays: profile.stats?.totalActiveDays,
       maxStreak: profile.stats?.maxStreak,
     };
