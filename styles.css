@@ -360,3 +360,29 @@ body.sketch-mode .sketch-toggle { background: #f1e4d9; border-color: var(--accen
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .project-card:hover, .note-card:hover, .button:hover { transform: none; }
 }
+
+/* A compact set of proof points under the opening statement. */
+.hero-stats {
+  display: grid;
+  grid-template-columns: 115px 145px 165px 1fr;
+  align-items: center;
+  gap: 25px;
+  padding-top: 23px;
+  padding-bottom: 25px;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.hero-stat { display: flex; flex-direction: column; gap: 3px; }
+.hero-stat strong { color: var(--ink); font: 400 30px/.95 var(--serif); }
+.hero-stat span { color: #989284; font: 8px var(--mono); letter-spacing: .1em; }
+.hero-stats > p { justify-self: end; margin: 0; color: var(--muted); text-align: right; font: italic 15px/1.25 var(--serif); }
+.hero-stats > p em { color: var(--accent); }
+@media (max-width: 760px) {
+  .hero-stats { grid-template-columns: repeat(3,1fr); gap: 14px; }
+  .hero-stats > p { grid-column: 1 / -1; justify-self: start; text-align: left; }
+}
+@media (max-width: 460px) {
+  .hero-stats { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; }
+  .hero-stat strong { font-size: 25px; }
+  .hero-stat span { font-size: 7px; letter-spacing: .05em; }
+}
