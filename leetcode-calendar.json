@@ -5,8 +5,7 @@
   "stats": {
     "solved": 252,
     "totalActiveDays": 267,
-    "maxStreak": 166,
-    "javaSolved": 245
+    "maxStreak": 166
   },
   "submissionCalendar": {
     "1765584000": 1,
@@ -276,5 +275,6 @@
     "1796947200": 1,
     "1797033600": 8,
     "1797120000": 1
-  }
+  },
+  "asOfDate": "2026-12-13"
 }
