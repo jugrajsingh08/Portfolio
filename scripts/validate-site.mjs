@@ -6,7 +6,7 @@ const css = readFileSync('styles.css', 'utf8');
 const js = readFileSync('script.js', 'utf8');
 
 for (const file of ['index.html', 'styles.css', 'script.js', 'favicon.svg']) {
-  assert.ok(existsSync(file), \`Missing required site asset: \${file}\`);
+  assert.ok(existsSync(file), 'Missing required site asset: ' + file);
 }
 
 const ids = new Set([...html.matchAll(/\bid="([^"]+)"/g)].map((match) => match[1]));
