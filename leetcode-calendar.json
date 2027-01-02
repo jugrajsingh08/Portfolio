@@ -1,12 +1,12 @@
 {
   "username": "jugrajsingh08",
   "source": "LeetCode public profile calendar",
-  "updatedAt": "2027-01-01T09:56:49.780Z",
-  "asOfDate": "2027-01-01",
+  "updatedAt": "2027-01-02T09:23:49.568Z",
+  "asOfDate": "2027-01-02",
   "stats": {
     "solved": 266,
-    "totalActiveDays": 277,
-    "maxStreak": 184
+    "totalActiveDays": 279,
+    "maxStreak": 186
   },
   "submissionCalendar": {
     "1767484800": 7,
@@ -285,6 +285,8 @@
     "1798416000": 1,
     "1798502400": 1,
     "1798588800": 3,
-    "1798675200": 5
+    "1798675200": 5,
+    "1798761600": 6,
+    "1798848000": 1
   }
 }
